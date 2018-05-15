@@ -1,5 +1,7 @@
 This is roughly how deployments would work at this exact moment, but things are likely to improve:
 
+*note*: it is recommended to have nginx used as a reverse proxy which points to the running pm2 service
+
 - clone repo
 - `make` will install the 3 sub modules, data_model, api & ui
 - assuming elasticsearch is up and running
